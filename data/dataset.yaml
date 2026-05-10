@@ -1,0 +1,18 @@
+path: ../data
+train: images/train
+val: images/val
+
+names:
+  0: hand_card
+  1: reward_card
+  2: shop_card
+  3: deck_button
+  4: draw_pile
+  5: discard_pile
+  6: relic
+  7: potion
+  8: map_node
+  9: hp_area
+  10: gold_area
+  11: energy_area
+  12: enemy_intent

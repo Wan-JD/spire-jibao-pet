@@ -1,0 +1,11 @@
+# 必需依赖
+pyautogui>=0.9.54
+Pillow>=10.0.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# 可选：热键/托盘功能，后续需要时再启用
+# keyboard>=0.13.5
+# pystray>=1.9.0
